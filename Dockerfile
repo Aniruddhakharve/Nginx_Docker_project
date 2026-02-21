@@ -1,12 +1,15 @@
-# Take Pateela
+#first take a base image 
 
 FROM nginx
 
-# Cooker
+#make your own work directory
 
 WORKDIR /app
 
-# ingredients
-COPY index.html /usr/share/nginx/html
+#copy your index.html to directory of nginx to host this site
+
+COPY index.html  /usr/share/nginx/html/
+
+#expose port no for indication
 
 EXPOSE 80
